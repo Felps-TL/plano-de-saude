@@ -23,10 +23,10 @@ O projeto está organizado em dois pacotes principais (`domain` e `main`), separ
 ```text
 src/
 └── plano01/
-    ├── main/
+    ├── domain/
     │   ├── Plano.java            # Modelo das modalidades de plano (mensalidade e % de coparticipação)
     │   ├── Beneficiario.java     # Modelo do cliente e associação com seu Plano
     │   ├── Atendimento.java      # Modelo de procedimento e cálculo individual de coparticipação
     │   └── Operadora.java        # Gerenciador central dos arrays, buscas, cadastros e relatórios
-    └── test/
+    └── main/
         └── PlanoDeSaudeTest01.java # Classe principal (main) com o menu interativo via Scanner
