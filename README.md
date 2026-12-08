@@ -18,7 +18,7 @@ O sistema opera através de um menu interativo via terminal com as seguintes op�
 
 ## 🏗️ Arquitetura do Projeto
 
-O projeto está organizado em dois pacotes principais (`plano01.main` e `plano01.test`), separando as regras de negócio da interface de execução:
+O projeto está organizado em dois pacotes principais (`domain` e `main`), separando as regras de negócio da interface de execução:
 
 ```text
 src/

@@ -1,9 +1,9 @@
-package plano01.test;
+package plano01.main;
 
-import plano01.main.Atendimento;
-import plano01.main.Beneficiario;
-import plano01.main.Operadora;
-import plano01.main.Plano;
+import plano01.domain.Atendimento;
+import plano01.domain.Beneficiario;
+import plano01.domain.Operadora;
+import plano01.domain.Plano;
 
 import java.util.Scanner;
 

@@ -1,4 +1,4 @@
-package plano01.main;
+package plano01.domain;
 
 public class Operadora {
     private Plano[] planos;
